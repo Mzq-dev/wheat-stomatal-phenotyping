@@ -1,0 +1,25 @@
+# Stomata Pipeline dependencies
+# Python 3.9+
+#
+# 注意:
+# 1. libvips 不是 pip 包，必须先安装原生库，pyvips 才能使用。
+# 2. PyTorch 请按本机 CUDA/CPU 环境安装对应 wheel。
+#    下面锁定的版本是本项目测试版本:
+#      torch 2.5.1 / torchvision 0.20.1
+#    本机实际安装的是 CUDA 12.1 版本 (+cu121)，换机器时按官方说明选择对应版本即可。
+# 3. ultralytics 建议固定为 8.4.52，模型权重是在该版本下保存的。
+
+torch==2.5.1
+torchvision==0.20.1
+
+ultralytics==8.4.52
+pyvips==3.1.1
+opencv-python==4.12.0.88
+scikit-learn==1.6.1
+scipy==1.13.1
+matplotlib==3.9.4
+pandas==2.3.2
+pyarrow==21.0.0
+numpy==2.0.2
+tqdm==4.67.1
+pillow==11.0.0
